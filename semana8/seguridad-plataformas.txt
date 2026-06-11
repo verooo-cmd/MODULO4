@@ -1,0 +1,5 @@
+Implementar contraseñas seguras
+Activar autenticación de dos factores
+Configurar permisos y roles
+Monitorear actividad sospechosa
+Educar a los usuarios

@@ -1,0 +1,12 @@
+uname -a : Muestra datos del sistema operativo y del kernel, es decir :
+Nombre del sistema (Linux)
+Versión del kernel
+Fecha de compilación del kernel
+Arquitectura del hardware (x86_64, ARM, etc.)
+Nombre del host
+
+
+whoami : Devuelve el nombre del usuario actual que ejecuta la sesión.
+
+¿ Por qué es útil conocer información del sistema cuando se administra un servidor ?
+Conocer y aplicar estas prácticas reduce la probabilidad de sufrir robo de datos, pérdida de dinero o daños a la reputación digital. Además, en entornos profesionales como la administración de servidores o empresas, estas medidas son críticas para cumplir con normativas de protección de datos y garantizar la confianza de los usuarios.
